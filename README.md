@@ -63,7 +63,7 @@ MediaStore's **date added** column cannot be changed by any app. Apps that sort 
 
 ## Development
 
-Tech stack: Kotlin, Jetpack Compose (Material 3), Gradle (Kotlin DSL), minSdk 30.
+Tech stack: Kotlin, Jetpack Compose (Material 3), Gradle (Kotlin DSL), minSdk 30, targetSdk 37.
 
 | Module | Contents |
 |---|---|
