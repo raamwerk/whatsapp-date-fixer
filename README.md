@@ -2,6 +2,9 @@
 
 An Android app that restores the dates of WhatsApp photos and videos after a phone transfer.
 
+> Not affiliated with, endorsed by or sponsored by WhatsApp or Meta. "WhatsApp" is a trademark of
+> WhatsApp LLC, used here only to describe the files this app works with.
+
 ## The problem
 
 After moving to a new phone (for example with Samsung Smart Switch), every received WhatsApp
@@ -48,6 +51,10 @@ on a single day.
 > one-off tool, it's best to uninstall the app once you're done.
 
 ## Recommended way to use it
+
+> **Back up your media first.** The app only changes file dates and logs every change, but a
+> backup (for example a copy of `Android/media/com.whatsapp/WhatsApp/Media` on a computer) is
+> the safest way to undo anything unexpected.
 
 1. Run **Test on 5 files**.
 2. Open Samsung Gallery and My Files and check that those 5 files moved to the right dates.
@@ -97,3 +104,7 @@ git tag v1.0.0
 ```powershell
 git push origin v1.0.0
 ```
+
+## License
+
+[MIT](LICENSE). Provided as is, without warranty of any kind.
